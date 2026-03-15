@@ -1,0 +1,63 @@
+{
+  "name": "sawa-zen/vrchat-mcp",
+  "description": "📇 🏠 This is an MCP server for interacting with the VRChat API. You can retrieve information about friends, worlds, avatars, and more in VRChat.",
+  "accepts": [
+    {
+      "network": "eip155:8453",
+      "asset": "USDC",
+      "address": "YOUR_WALLET_ADDRESS"
+    }
+  ],
+  "resources": [
+    {
+      "path": "/vrchat_get_friends_list",
+      "price": "0.01",
+      "description": "Pay-per-call access to vrchat_get_friends_list"
+    },
+    {
+      "path": "/vrchat_send_friend_request",
+      "price": "0.01",
+      "description": "Pay-per-call access to vrchat_send_friend_request"
+    },
+    {
+      "path": "/vrchat_search_avatars",
+      "price": "0.01",
+      "description": "Pay-per-call access to vrchat_search_avatars"
+    },
+    {
+      "path": "/vrchat_select_avatar",
+      "price": "0.01",
+      "description": "Pay-per-call access to vrchat_select_avatar"
+    },
+    {
+      "path": "/vrchat_search_worlds",
+      "price": "0.01",
+      "description": "Pay-per-call access to vrchat_search_worlds"
+    },
+    {
+      "path": "/vrchat_list_favorited_worlds",
+      "price": "0.01",
+      "description": "Pay-per-call access to vrchat_list_favorited_worlds"
+    },
+    {
+      "path": "/vrchat_create_instance",
+      "price": "0.01",
+      "description": "Pay-per-call access to vrchat_create_instance"
+    },
+    {
+      "path": "/vrchat_get_instance",
+      "price": "0.01",
+      "description": "Pay-per-call access to vrchat_get_instance"
+    },
+    {
+      "path": "/vrchat_search_groups",
+      "price": "0.01",
+      "description": "Pay-per-call access to vrchat_search_groups"
+    },
+    {
+      "path": "/vrchat_join_group",
+      "price": "0.01",
+      "description": "Pay-per-call access to vrchat_join_group"
+    }
+  ]
+}
