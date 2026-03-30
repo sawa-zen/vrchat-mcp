@@ -14,6 +14,10 @@ This project is a Model Context Protocol (MCP) server for interacting with the V
   <img width="380" height="200" src="https://glama.ai/mcp/servers/u763zoyi5a/badge" />
 </a>
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/sawa-zen-vrchat-mcp).
+
 ## Overview
 
 The VRChat MCP server provides a way to access VRChat's API endpoints in a structured manner. It supports a wide range of functionalities, including user authentication, retrieving user and friend information, accessing avatar and world data, and more.
